@@ -72,4 +72,5 @@ export class AppModule { }
   ]
 ```
 
-6.  You are done. Run `npm start` !
+6.  You are done. Run `npm start` and open [http://localhost:4200](http://localhost:4200)! 
+    Scroll down, scroll up!

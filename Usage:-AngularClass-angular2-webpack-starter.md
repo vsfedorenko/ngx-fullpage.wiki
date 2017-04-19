@@ -90,6 +90,8 @@ export class AppComponent implements OnInit {
 5.  Tell webpack about jQuery ... Edit `config/webpack.common.js` plugins section and add the following lines at the end of it.
 ```js
   plugins: [
+    ...
+    
     new webpack.ProvidePlugin({
       jQuery: 'jquery',
       $: 'jquery',

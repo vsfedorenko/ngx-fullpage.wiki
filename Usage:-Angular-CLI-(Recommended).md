@@ -1,4 +1,4 @@
-Angular CLI usage
+## Angular CLI usage
 
 1.  Create new project (if you starting from scratch)
 ```bash

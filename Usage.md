@@ -54,7 +54,7 @@ export class AppModule { }
 </div>
 ```
 
-5.  Update scripts section in `.angular-cli.json`
+5.  Update scripts section in `.angular-cli.json` with `jquery` and `fullpage.js` modules path
 ```json
 {
   "project": {
@@ -62,12 +62,14 @@ export class AppModule { }
   },
   "apps": [
     {
-      ...
+      
       "scripts": [
         "../node_modules/jquery/dist/jquery.js",
         "../node_modules/fullpage.js/dist/jquery.fullpage.js"
       ], 
-      ...  
+        
     }
   ]
 ```
+
+6.  You are done. Run `npm start` !

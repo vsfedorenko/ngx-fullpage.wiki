@@ -6,4 +6,4 @@ It is fully functional on all modern browsers, as well as some old ones such as 
 
 **[ngx-fullpage](https://github.com/meiblorn/ngx-fullpage)** — Angular 2 fullPage.js port library. However, it is just a Angular 2 directive wrapper for the **fullpage.js** library, so it's not a native complete port for the Angular 2 with typescript language support. Anyway, it grants you great possibilities and let you avoid working with jquery.
 
-Happy usage!
+Happy [usage (click me)](https://github.com/meiblorn/ngx-fullpage/wiki/Usage)! [next -->](https://github.com/meiblorn/ngx-fullpage/wiki/Usage)

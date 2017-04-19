@@ -34,29 +34,70 @@ import { MnFullpageModule } from 'ngx-fullpage';
 export class AppModule { }
 ```
 
-4.  Update `app.component.html` template
-```html
-<div mnFullpage>
-  <div class="section welcome-section fp-section fp-table">
-    <div class="fp-tableCell">
-      1
+4.  Update `app.component.ts` component
+```typescript
+// ... Other imports ...
+
+import 'jquery'; // Import jQuery
+import 'fullpage.js'; // Import fullpage.js
+
+/*
+ * App Component
+ * Top Level Component
+ */
+@Component({
+  selector: 'app',
+  encapsulation: ViewEncapsulation.None,
+  styleUrls: [
+    './app.component.css'
+  ],
+  template: `
+    <div mnFullpage>
+      <div class="section welcome-section fp-section fp-table">
+        <div class="fp-tableCell">
+          1
+        </div>
+      </div>
+      <div class="section welcome-section fp-section fp-table">
+        <div class="fp-tableCell">
+          2
+        </div>
+      </div>
+      <div class="section welcome-section fp-section fp-table">
+        <div class="fp-tableCell">
+          3
+        </div>
+      </div>
     </div>
-  </div>
-  <div class="section welcome-section fp-section fp-table">
-    <div class="fp-tableCell">
-      2
-    </div>
-  </div>
-  <div class="section welcome-section fp-section fp-table">
-    <div class="fp-tableCell">
-      3
-    </div>
-  </div>
-</div>
+  `
+})
+export class AppComponent implements OnInit {
+  public angularclassLogo = 'assets/img/angularclass-avatar.png';
+  public name = 'Angular 2 Webpack Starter';
+  public url = 'https://twitter.com/AngularClass';
+
+  constructor(
+    public appState: AppState
+  ) {}
+
+  public ngOnInit() {
+    console.log('Initial App State', this.appState.state);
+  }
+
+}
 ```
 
-5.  Import `jquery` and `fullpage.js` in the `vendors.module.ts` file.
-```typescript
-import 'jquery';
-import 'fullpage.js';
+5.  Tell webpack about jQuery ... Edit `config/webpack.common.js` plugins section and add the following lines at the end of it.
+```js
+  plugins: [
+    new webpack.ProvidePlugin({
+      jQuery: 'jquery',
+      $: 'jquery',
+      jquery: 'jquery'
+    })
+  ]
 ```
+
+6.  You are done. Run `npm start` and open [http://localhost:3000](http://localhost:4200)! 
+    Scroll down, scroll up!
+

@@ -62,10 +62,12 @@ export class AppModule { }
   },
   "apps": [
     {
-      
+      "styles": [
+        "./node_modules/fullpage.js/dist/fullpage.css" 
+      ],
       "scripts": [
-        "../node_modules/jquery/dist/jquery.js",
-        "../node_modules/fullpage.js/dist/jquery.fullpage.js"
+        "./node_modules/jquery/dist/jquery.js",
+        "./node_modules/fullpage.js/dist/fullpage.js"
       ], 
         
     }

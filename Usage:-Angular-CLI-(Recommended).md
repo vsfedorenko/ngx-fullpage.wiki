@@ -1,5 +1,10 @@
 ## Angular CLI usage
 
+Checkout project scaffolding repository to get working example:
+https://github.com/meiblorn/ngx-fullpage-scaffolding
+
+or follow steps below to get your own working solution:
+
 1.  Create new project (if you starting from scratch)
 ```bash
 ng new project-name
